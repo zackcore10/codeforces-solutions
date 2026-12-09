@@ -6,13 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 2 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (1)
+- [constructive algorithms](#constructive-algorithms) (1)
+- [math](#math) (1)
 - [number theory](#number-theory) (1)
 
 ---
@@ -22,6 +24,18 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.java) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.java) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.java) |
 
 ### number theory
 

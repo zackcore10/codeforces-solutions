@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 4 |
+| 3 | 7 |
 
 ---
 
@@ -14,8 +14,11 @@
 
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
+- [implementation](#implementation) (1)
 - [math](#math) (1)
 - [number theory](#number-theory) (1)
+- [sortings](#sortings) (1)
+- [strings](#strings) (1)
 
 ---
 
@@ -31,6 +34,12 @@
 |---|---------|------------|----------|
 | 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.java) |
 
+### implementation
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
+
 ### math
 
 | # | Problem | Difficulty | Solution |
@@ -42,6 +51,18 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.java) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
+
+### strings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | 800 | [Java 21](https://github.com/zackcore10/codeforces-solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.java) |
 
 ---
 
